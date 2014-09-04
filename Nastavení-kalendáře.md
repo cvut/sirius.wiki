@@ -8,6 +8,7 @@
 * [Calendar.app (OS X)](Nastavení-Calendar.app-(OS-X))
 * [MS Outlook 2013](Nastavení-MS-Outlook-2013)
 * [Windows 8 kalendář](Nastavení-kalendáře-Windows-8)
+* [[Mozilla Thunderbird s rozšířením Lightning|Nastavení Lightning (Thunderbird)]]
 
 ### Webové aplikace
 

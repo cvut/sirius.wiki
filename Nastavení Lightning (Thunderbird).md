@@ -17,4 +17,4 @@
 
 6. Kalendář si můžete skrýt či zobrazit v levém panelu.
 
-    ![](img/lightning_05.png)
+    [![](img/lightning_05.png)](img/lightning_05.png)
