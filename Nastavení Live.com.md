@@ -13,6 +13,6 @@ Nastavení kalendáře na Live.com / Outlook.com se projeví i v [[kalendáři p
 
     ![](img/live.com_03.png)
 
-5. Kalendář se vám za malou chvíli zobrazí na hlavní obrazovce. Skrýt si jej můžete v menu nastavení které se nachází na horvní liště vpravo pod ozubeným kolem.
+5. Kalendář se vám za malou chvíli zobrazí na hlavní obrazovce. Skrýt si jej můžete v menu nastavení které se nachází na horní liště vpravo pod ozubeným kolem.
 
-    ![](img/live.com_03.png)
+    [![](img/live.com_04.png)](img/live.com_04.png)

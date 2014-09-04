@@ -12,5 +12,5 @@
 ### Webové aplikace
 
 * [Google Calendar](Nastavení-Google-Calendar)
-
+* [[Live.com (Outlook.com)|Nastavení Live.com]]
 
