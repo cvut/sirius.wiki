@@ -1,1 +1,0 @@
-* [Calendar.app (OS X)](Nastavení-Calendar.app-(OS-X))
