@@ -1,5 +1,6 @@
 * [Android (Google)](Nastavení-Android)
 * [Calendar.app (OS X)](Nastavení-Calendar.app-(OS-X))
 * [Google Calendar](Nastavení-Google-Calendar)
+* [iOS (iPhone a iPad)](Nastavení-iOS-(iPhone,-iPad))
 * [MS Outlook 2013](Nastavení-MS-Outlook-2013)
 * [Windows 8 kalendář](Nastavení-kalendáře-Windows-8)
