@@ -6,6 +6,6 @@ Tento postup platí pro nativní kalendář na Androidu (Google Calendar), kter�
 
 3. Vyvolejte nabídku aplikace, klikněte na `Calendars to display` a dále na `Calendars to sync`.
 
-    ![](img/android_01.png)  ![](img/android_02.png)
+    ![](img/android_01.png) ![](img/android_02.png)
 
 4. Zde byste měli objevit Váš nový kalendář; zaškrtněte jej a klikněte na `OK`.
