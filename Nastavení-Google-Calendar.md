@@ -15,3 +15,5 @@
 5. Změňte si jméno kalendáře v poli `Calendar Name` a klikněte na `Save` (Uložit).
 
     ![](img/google_calendar_04.png)
+
+**Upozornění:** Google kalendář (na rozdíl od ostatních) neumožňuje nastavit automatickou aktualizaci externího kalendáře. To znamená, že změny v rozvrhu, které nastanou až po přidání do Google kalendáře, se v něm nemusí projevit (anebo s velkým zpožděním). Momentálně zvažujeme možná řešení tohoto omezení.
