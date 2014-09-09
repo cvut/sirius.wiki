@@ -1,2 +1,2 @@
 * **[[Home]]**
-* **[[Nastavení Kalendáře]]**
+* **[[Nastavení kalendáře v PIM]]**
