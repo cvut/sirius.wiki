@@ -14,7 +14,7 @@
 
 * [Android (Google)](Nastavení-Android)
 * [iOS (iPhone, iPad)](Nastavení-iOS-(iPhone,-iPad))
-* BlackBerry (TBD)
+* [BlackBerry](Nastavení-BlackBerry)
 
   
 
