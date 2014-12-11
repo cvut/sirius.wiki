@@ -7,4 +7,4 @@
 |        | Přidání rozvrhových okének představující akce.  #82  | ?           |            |
 |        | Přebírání základních údajů o „fakulto-semestru“ z KOS.             | ?           |            |
 
-_\* Odhadovaný počet „člověkohodin.“_
+_\* Odhadovaný počet „člověkodní.“_
