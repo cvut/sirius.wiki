@@ -6,5 +6,6 @@
 | 4.     | API pro ruční zadávání událostí.                                   | 1           |            |
 |        | Přidání rozvrhových okének představující akce.  #82  | ?           |            |
 |        | Přebírání základních údajů o „fakulto-semestru“ z KOS.             | ?           |            |
+|        | Rozšíření záznamu události o vazbu na rozvrhové výjimky, kterými byla ovlivněna. [FEL] | 1  |   |
 
 _\* Odhadovaný počet „člověkodní.“_
