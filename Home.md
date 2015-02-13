@@ -1,1 +1,1 @@
-![](img/calendar.png)
+![](wiki/img/calendar.png)
