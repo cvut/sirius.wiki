@@ -1,6 +1,6 @@
 | Pořadí | Popis                                                              | Náročnost * | Úkoly        | Deadline   |
 |--------|--------------------------------------------------------------------|-------------|--------------|------------|
-| 1.     | Přidání zkoušek, jednorázových akcí a akcí typu „omezení učitele.“ | 1           | [#49]        | <del>14.</del> 21. 12. 04 |
+| 1.     | Přidání zkoušek, jednorázových akcí a akcí typu „omezení učitele.“ | 1           | [#49]        | √ |
 | 2.     | Filtrování dle typu události.                                      | 1           | <del>[#85]</del>        | √          |
 | 3.     | API pro správu rozvrhových výjimek (a dořešení GTF kódů).          | 4           | [#83], [#84] |            |
 | 4.     | Právový model a autorizace přes OAuth 2.0.                         | 7           | [#42]        |            |
