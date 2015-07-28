@@ -2,10 +2,10 @@
 |--------|--------------------------------------------------------------------|-------------|--------------|------------|
 | 1.     | Přidání zkoušek a jednorázových akcí                               | 1           | <del>[#49]</del> | √      |
 | 2.     | Filtrování dle typu události.                                      | 1           | <del>[#85]</del> | √      |
-| 3.     | API pro našeptávač (potřeba pro kalendářní widget)                 | 1           | [#91]        | 2015-05-31 |
-| 4.     | Přidání akcí typu „omezení učitele“                                | 1           | [#82]        |            |
-| 5.     | API pro správu rozvrhových výjimek (a dořešení GTF kódů).          | 4           | [#83], [#84] |            |
-| 6.     | Právový model a autorizace přes OAuth 2.0.                         | 7           | [#42]        |            |
+| 3.     | API pro našeptávač (potřeba pro kalendářní widget)                 | 1           | <del>[#91]</del> | √ |
+| 4.     | Právový model a autorizace přes OAuth 2.0.                         | 7           | [#42], [#121]    |
+| 5.     | Přidání akcí typu „omezení učitele“                                | 1           | [#82]        |            |
+| 6.     | API pro správu rozvrhových výjimek.                                | 4           | [#83], [#84] |            |
 | 7.     | API pro ruční zadávání událostí.                                   | 1           |              |            |
 |        | Přidání rozvrhových okének představující akce.                     | ?           | [#82]        |            |
 |        | Přebírání základních údajů o „fakulto-semestru“ z KOS.             | ?           |              |            |
@@ -21,3 +21,4 @@ _\* Odhadovaný počet „člověkodní“ zaokrouhlený na celá čísla._
 [#85]: https://github.com/cvut/sirius/issues/85
 [#82]: https://github.com/cvut/sirius/issues/82
 [#91]: https://github.com/cvut/sirius/issues/91
+[#121]: https://github.com/cvut/sirius/issues/121
