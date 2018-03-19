@@ -1,0 +1,34 @@
+Sirius je aplikační služba, která řeší organizaci času na fakultě.
+
+== Motivace
+
+* KOS pracuje pouze s rigidním 14denním rozvrhem;
+** nereflektuje skutečný průběh semestru (přesuny výuky, státní svátky, …),
+** nepodporuje blokovou výuku,
+** nezohledňuje rozdílný harmonogram fakult,
+** nezobrazuje tělocviky.
+* https://timetable.fit.cvut.cz/public/[Timetable] používaný na FIT & FEL také nevyhovující:
+** omezení výše + chybí výuka z dalších fakult,
+** ale zobrazuje i rozvrh učitele, předmětu, místnosti, …
+* Neexistuje strukturovaná správa rozvrhových výjimek.
+* KOS neeviduje některé parametry harmonogramu na fakultách.
+
+== Jak to Sirius řeší?
+
+* Kompletní správa rozvrhových výjimek (plánovaných i neplánovaných).
+* Transformace 14denního rozvrhu z KOS do kalendáře:
+.. načtení rozvrhových dat z KOSapi,
+.. převod hodin na skutečný čas – řeší rozdílné harmonogramy fakult,
+.. uplatnění rozvrhových výjimek.
+* RESTful API poskytující iCalendar a JSON;
+** kalendářní rozvrh osoby, předmětu a místnosti (read-only),
+** rozvrhové výjimky (read-write pro rozvrháře).
+
+== Přínosy pro uživatele
+
+* Výukový rozvrh ve formě kalendáře (vyučujícího, studenta, předmětu, místnosti), odpovídající skutečnému průběhu semestru (reflektuje státní svátky, přesuny výuky, prohozené dny, …).
+* Rozvrh bude (konečně) obsahovat i předměty zapsané na jiné fakultě a tělocviky (ÚTVS), a to se správnými časy (problém rozdílného harmonogramu).
+* Podpora standardního formátu iCalendar (je možné otevřít v libovolném http://en.wikipedia.org/wiki/Personal_information_manager[PIM]; v Thunderbird, na Androidu, Google Calendar, …).
+* Koncepční cesta pro informování o změnách v rozvrhu.
+* Plánovaná navazující komponenta pro podporu přesunů studentů mezi paralelkami v průběhu semestru (viz https://www.lucidchart.com/publicSegments/view/524c7bcd-a9a8-424e-b76a-25c90a004a97/image.png[diagram]).
+* FEL aktuálně integruje zdroje Siria do „studentského portálu“ a je zde velký potenciál pro nasazení i na dalších fakultách.
