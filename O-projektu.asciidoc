@@ -7,7 +7,7 @@ Sirius je aplikační služba, která řeší organizaci času na fakultě.
 ** nepodporuje blokovou výuku,
 ** nezohledňuje rozdílný harmonogram fakult,
 ** nezobrazuje tělocviky.
-* https://timetable.fit.cvut.cz/public/[Timetable] používaný na FIT & FEL také nevyhovující:
+* https://timetable.fit.cvut.cz/old/[Timetable] používaný na FIT a FEL také nevyhovující:
 ** omezení výše + chybí výuka z dalších fakult,
 ** ale zobrazuje i rozvrh učitele, předmětu, místnosti, …
 * Neexistuje strukturovaná správa rozvrhových výjimek.
@@ -30,5 +30,10 @@ Sirius je aplikační služba, která řeší organizaci času na fakultě.
 * Rozvrh bude (konečně) obsahovat i předměty zapsané na jiné fakultě a tělocviky (ÚTVS), a to se správnými časy (problém rozdílného harmonogramu).
 * Podpora standardního formátu iCalendar (je možné otevřít v libovolném http://en.wikipedia.org/wiki/Personal_information_manager[PIM]; v Thunderbird, na Androidu, Google Calendar, …).
 * Koncepční cesta pro informování o změnách v rozvrhu.
-* Plánovaná navazující komponenta pro podporu přesunů studentů mezi paralelkami v průběhu semestru (viz https://www.lucidchart.com/publicSegments/view/524c7bcd-a9a8-424e-b76a-25c90a004a97/image.png[diagram]).
-* FEL aktuálně integruje zdroje Siria do „studentského portálu“ a je zde velký potenciál pro nasazení i na dalších fakultách.
+
+== Rozhraní pro uživatele
+
+Aktuálně existují dvě hlavní uživatelská rozhraní:
+
+* https://timetable.fit.cvut.cz/new/[Fittable] (FIT)
+* https://portal.fel.cvut.cz/FelSight/[FelSight] (FEL)
