@@ -23,3 +23,4 @@
 
 * [[Google Calendar|Nastavení-Google-Calendar]]
 * [[Live.com (Outlook.com)|Nastavení Live.com]]
+* [[Proton Calendar|Nastavení Proton Calendar]]
